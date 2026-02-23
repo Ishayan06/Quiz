@@ -1,0 +1,65 @@
+{
+  "branch": "Computer Science",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does CPU stand for?",
+      "options": ["Central Processing Unit", "Computer Personal Unit", "Central Print Unit", "Control Processing Unit"],
+      "answer": "Central Processing Unit"
+    },
+    {
+      "id": 2,
+      "question": "Which language is mainly used for web page structure?",
+      "options": ["Python", "HTML", "C++", "Java"],
+      "answer": "HTML"
+    },
+    {
+      "id": 3,
+      "question": "Which data structure uses FIFO principle?",
+      "options": ["Stack", "Queue", "Tree", "Graph"],
+      "answer": "Queue"
+    },
+    {
+      "id": 4,
+      "question": "Which company developed Windows?",
+      "options": ["Apple", "Google", "Microsoft", "IBM"],
+      "answer": "Microsoft"
+    },
+    {
+      "id": 5,
+      "question": "What does RAM stand for?",
+      "options": ["Random Access Memory", "Read Access Memory", "Run Access Memory", "Rapid Access Memory"],
+      "answer": "Random Access Memory"
+    },
+    {
+      "id": 6,
+      "question": "Which symbol is used for single-line comments in Java?",
+      "options": ["//", "/*", "#", "<!--"],
+      "answer": "//"
+    },
+    {
+      "id": 7,
+      "question": "Which of the following is an operating system?",
+      "options": ["Linux", "Oracle", "Python", "Chrome"],
+      "answer": "Linux"
+    },
+    {
+      "id": 8,
+      "question": "Which data type stores true or false?",
+      "options": ["int", "boolean", "float", "char"],
+      "answer": "boolean"
+    },
+    {
+      "id": 9,
+      "question": "What does URL stand for?",
+      "options": ["Uniform Resource Locator", "Universal Reference Link", "Uniform Remote Link", "User Resource Locator"],
+      "answer": "Uniform Resource Locator"
+    },
+    {
+      "id": 10,
+      "question": "Which database is NoSQL?",
+      "options": ["MySQL", "MongoDB", "Oracle", "PostgreSQL"],
+      "answer": "MongoDB"
+    }
+  ]
+}

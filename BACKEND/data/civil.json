@@ -1,0 +1,65 @@
+{
+  "branch": "Civil Engineering",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main binding material in concrete?",
+      "options": ["Cement", "Sand", "Steel", "Brick"],
+      "answer": "Cement"
+    },
+    {
+      "id": 2,
+      "question": "Which test measures workability of concrete?",
+      "options": ["Slump Test", "Tensile Test", "Compression Test", "Impact Test"],
+      "answer": "Slump Test"
+    },
+    {
+      "id": 3,
+      "question": "Which instrument is used to measure angles in surveying?",
+      "options": ["Theodolite", "Barometer", "Thermometer", "Compass"],
+      "answer": "Theodolite"
+    },
+    {
+      "id": 4,
+      "question": "What is the standard pH of potable water?",
+      "options": ["7", "3", "10", "12"],
+      "answer": "7"
+    },
+    {
+      "id": 5,
+      "question": "Which type of foundation is used for weak soil?",
+      "options": ["Shallow Foundation", "Deep Foundation", "Strip Foundation", "Pad Foundation"],
+      "answer": "Deep Foundation"
+    },
+    {
+      "id": 6,
+      "question": "Unit of force is?",
+      "options": ["Newton", "Pascal", "Watt", "Joule"],
+      "answer": "Newton"
+    },
+    {
+      "id": 7,
+      "question": "What is RCC?",
+      "options": ["Reinforced Cement Concrete", "Rapid Cement Concrete", "Rough Cement Concrete", "Rigid Cement Construction"],
+      "answer": "Reinforced Cement Concrete"
+    },
+    {
+      "id": 8,
+      "question": "Which material is used for road surfacing?",
+      "options": ["Bitumen", "Plastic", "Glass", "Wood"],
+      "answer": "Bitumen"
+    },
+    {
+      "id": 9,
+      "question": "Which test checks soil compaction?",
+      "options": ["Proctor Test", "Slump Test", "Flexure Test", "Hardness Test"],
+      "answer": "Proctor Test"
+    },
+    {
+      "id": 10,
+      "question": "Which structure carries water across a valley?",
+      "options": ["Bridge", "Dam", "Tunnel", "Canal"],
+      "answer": "Bridge"
+    }
+  ]
+}

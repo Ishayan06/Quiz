@@ -1,0 +1,65 @@
+{
+  "branch": "Biotechnology",
+  "questions": [
+    {
+      "id": 1,
+      "question": "DNA stands for?",
+      "options": ["Deoxyribonucleic Acid", "Dynamic Nuclear Acid", "Dual Nitrogen Acid", "None of the above"],
+      "answer": "Deoxyribonucleic Acid"
+    },
+    {
+      "id": 2,
+      "question": "RNA stands for?",
+      "options": ["Ribonucleic Acid", "Rapid Nuclear Acid", "Random Nucleic Acid", "Reactive Nitrogen Acid"],
+      "answer": "Ribonucleic Acid"
+    },
+    {
+      "id": 3,
+      "question": "Which organelle is known as the powerhouse of the cell?",
+      "options": ["Nucleus", "Mitochondria", "Ribosome", "Chloroplast"],
+      "answer": "Mitochondria"
+    },
+    {
+      "id": 4,
+      "question": "Which process converts glucose into energy?",
+      "options": ["Photosynthesis", "Respiration", "Digestion", "Fermentation"],
+      "answer": "Respiration"
+    },
+    {
+      "id": 5,
+      "question": "Which enzyme is used in DNA replication?",
+      "options": ["DNA Polymerase", "Amylase", "Protease", "Lipase"],
+      "answer": "DNA Polymerase"
+    },
+    {
+      "id": 6,
+      "question": "What is the basic unit of life?",
+      "options": ["Atom", "Cell", "Tissue", "Organ"],
+      "answer": "Cell"
+    },
+    {
+      "id": 7,
+      "question": "Which technique is used to amplify DNA?",
+      "options": ["PCR", "ELISA", "X-Ray", "Chromatography"],
+      "answer": "PCR"
+    },
+    {
+      "id": 8,
+      "question": "Which blood cells fight infection?",
+      "options": ["RBC", "WBC", "Platelets", "Plasma"],
+      "answer": "WBC"
+    },
+    {
+      "id": 9,
+      "question": "Which molecule carries genetic information?",
+      "options": ["Protein", "DNA", "Carbohydrate", "Lipid"],
+      "answer": "DNA"
+    },
+    {
+      "id": 10,
+      "question": "Which gas is used by plants in photosynthesis?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "answer": "Carbon Dioxide"
+    }
+  ]
+}

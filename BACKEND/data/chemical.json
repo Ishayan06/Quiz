@@ -1,0 +1,65 @@
+{
+  "branch": "Chemical Engineering",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the pH of pure water?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7"
+    },
+    {
+      "id": 2,
+      "question": "Which gas is known as laughing gas?",
+      "options": ["Oxygen", "Nitrous Oxide", "Carbon Dioxide", "Hydrogen"],
+      "answer": "Nitrous Oxide"
+    },
+    {
+      "id": 3,
+      "question": "Which law relates pressure and volume?",
+      "options": ["Boyle's Law", "Ohm's Law", "Newton's Law", "Faraday's Law"],
+      "answer": "Boyle's Law"
+    },
+    {
+      "id": 4,
+      "question": "What is H2O commonly known as?",
+      "options": ["Salt", "Hydrogen Peroxide", "Water", "Oxygen"],
+      "answer": "Water"
+    },
+    {
+      "id": 5,
+      "question": "Which process separates liquids based on boiling point?",
+      "options": ["Distillation", "Filtration", "Evaporation", "Sublimation"],
+      "answer": "Distillation"
+    },
+    {
+      "id": 6,
+      "question": "Unit of temperature in SI is?",
+      "options": ["Celsius", "Kelvin", "Fahrenheit", "Rankine"],
+      "answer": "Kelvin"
+    },
+    {
+      "id": 7,
+      "question": "Which element has atomic number 1?",
+      "options": ["Helium", "Hydrogen", "Oxygen", "Nitrogen"],
+      "answer": "Hydrogen"
+    },
+    {
+      "id": 8,
+      "question": "Which process converts solid directly to gas?",
+      "options": ["Condensation", "Sublimation", "Freezing", "Melting"],
+      "answer": "Sublimation"
+    },
+    {
+      "id": 9,
+      "question": "What is NaCl commonly known as?",
+      "options": ["Sugar", "Salt", "Baking Soda", "Lime"],
+      "answer": "Salt"
+    },
+    {
+      "id": 10,
+      "question": "Which gas is essential for combustion?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Helium"],
+      "answer": "Oxygen"
+    }
+  ]
+}

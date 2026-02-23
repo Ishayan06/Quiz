@@ -1,0 +1,65 @@
+{
+  "branch": "Mechanical Engineering",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which law states that every action has an equal and opposite reaction?",
+      "options": ["Newton's First Law", "Newton's Second Law", "Newton's Third Law", "Ohm's Law"],
+      "answer": "Newton's Third Law"
+    },
+    {
+      "id": 2,
+      "question": "Unit of pressure is?",
+      "options": ["Pascal", "Newton", "Watt", "Joule"],
+      "answer": "Pascal"
+    },
+    {
+      "id": 3,
+      "question": "Which device converts mechanical energy into electrical energy?",
+      "options": ["Motor", "Generator", "Pump", "Compressor"],
+      "answer": "Generator"
+    },
+    {
+      "id": 4,
+      "question": "Which cycle is used in petrol engines?",
+      "options": ["Diesel Cycle", "Otto Cycle", "Carnot Cycle", "Rankine Cycle"],
+      "answer": "Otto Cycle"
+    },
+    {
+      "id": 5,
+      "question": "What is the unit of power?",
+      "options": ["Watt", "Newton", "Pascal", "Kelvin"],
+      "answer": "Watt"
+    },
+    {
+      "id": 6,
+      "question": "Which material is commonly used for gears?",
+      "options": ["Rubber", "Steel", "Wood", "Plastic"],
+      "answer": "Steel"
+    },
+    {
+      "id": 7,
+      "question": "What is the boiling point of water at 1 atm?",
+      "options": ["50°C", "100°C", "150°C", "200°C"],
+      "answer": "100°C"
+    },
+    {
+      "id": 8,
+      "question": "Which instrument measures temperature?",
+      "options": ["Barometer", "Thermometer", "Manometer", "Speedometer"],
+      "answer": "Thermometer"
+    },
+    {
+      "id": 9,
+      "question": "Which machine is used to lift heavy loads?",
+      "options": ["Crane", "Lathe", "Drill", "Milling Machine"],
+      "answer": "Crane"
+    },
+    {
+      "id": 10,
+      "question": "Which property measures resistance to deformation?",
+      "options": ["Hardness", "Density", "Viscosity", "Conductivity"],
+      "answer": "Hardness"
+    }
+  ]
+}
